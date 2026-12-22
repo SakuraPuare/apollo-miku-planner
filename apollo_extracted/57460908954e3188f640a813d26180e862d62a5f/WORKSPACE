@@ -35,10 +35,9 @@ http_archive(
 )
 http_archive(
     name = "build_bazel_rules_apple",
-    sha256 = "a8c10abb5d41624e12b6c6f466cbe847ebc6214a99cd88a6e77c48f75734b547",
+    sha256 = "35cef2d87d8e87daeca079edf6d48ded182dfb1631dcfcf992ca0bf4e1ddaa68",
     urls = [
-        "https://apollo-system.cdn.bcebos.com/archive/8.0/rules_apple.5.3.1.tar.gz",
-        "https://github.com/bazelbuild/rules_apple/releases/download/5.3.1/rules_apple.5.3.1.tar.gz",
+        "https://github.com/bazelbuild/rules_apple/releases/download/5.5.0/rules_apple.5.5.0.tar.gz",
     ],
 )
 http_archive(
