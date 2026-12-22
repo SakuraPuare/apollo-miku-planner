@@ -43,10 +43,10 @@ http_archive(
 )
 http_archive(
     name = "rules_foreign_cc",
-    sha256 = "327b3fcacde97b9665424db2b6c37e6f8da59ecc783dc5b8683c69396f820a12",
-    strip_prefix = "rules_foreign_cc-0.16.0",
+    sha256 = "3d089c46c1bbd7da10446de457ae3cfbe7b0cfae8836d6225f62a15c90134caa",
+    strip_prefix = "rules_foreign_cc-0.17.0",
     urls = [
-        "https://github.com/bazelbuild/rules_foreign_cc/releases/download/0.16.0/rules_foreign_cc-0.16.0.tar.gz",
+        "https://github.com/bazelbuild/rules_foreign_cc/releases/download/0.17.0/rules_foreign_cc-0.17.0.tar.gz",
     ],
 )
 load("@rules_foreign_cc//foreign_cc:repositories.bzl", "rules_foreign_cc_dependencies")
