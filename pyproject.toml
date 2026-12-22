@@ -20,4 +20,4 @@ dev = [
 
 [tool.pytest.ini_options]
 testpaths = ["tests", "工具/tests"]
-pythonpath = ["可视化"]
+pythonpath = [".", "可视化"]
